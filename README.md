@@ -1,6 +1,6 @@
 # Olá! Eu sou o Gabriel Sandes 👋🏻
 
-🎓 Estudante de Tecnologia da Informação, atualmente cursando o 2º módulo do curso Técnico em Informática.
+🎓 Estudante de Tecnologia da Informação.
 
 ## 🔗 Contato
 
@@ -22,7 +22,7 @@
 
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Apache Cassandra](https://img.shields.io/badge/Apache%20Cassandra-1287B1?style=for-the-badge&logo=apachecassandra&logoColor=white)
 
 ## 🔧 Ferramentas
 
