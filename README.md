@@ -26,12 +26,13 @@ Quero atuar em suporte técnico e infraestrutura. Uso programação para automat
 | Área | Uso prático | Em estudo |
 |---|---|---|
 | Sistemas operacionais | Windows (instalação, drivers, configuração) | Linux |
-| Redes | Diagnóstico de conectividade | — |
+| Redes | Diagnóstico de conectividade | Trilha de Redes Cisco NetAcad |
 | Hardware | Montagem, manutenção e substituição de componentes | — |
 | Automação | Python (projeto JARVIS) · Bash | Scripts para rotinas de suporte |
 | Banco de dados | MySQL | — |
 | Containers | — | Docker |
 | Ferramentas | Git, GitHub | — |
+| Certificações | — | Microsoft AZ-900 (planejada) |
 
 ## Projetos em destaque
 
