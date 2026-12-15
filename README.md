@@ -3,7 +3,7 @@
 **Técnico em Informática em formação · Suporte Técnico e Infraestrutura de TI**
 Poá, SP · Disponível para início imediato (CLT, estágio ou PJ), presencial ou híbrido no Alto Tietê e Grande SP
 
-[LinkedIn](https://www.linkedin.com/in/gabriel-silvasandes-9758a6386) · [gabrielsilvasandes0@gmail.com](mailto:gabrielsilvasandes0@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/gabriel-silva-sandes-9758a6386/) · [gabrielsilvasandes0@gmail.com](mailto:gabrielsilvasandes0@gmail.com)
 
 ---
 
@@ -47,5 +47,5 @@ Quero atuar em suporte técnico e infraestrutura. Uso programação para automat
 
 ## Contato
 
-LinkedIn: [gabriel-silvasandes](https://www.linkedin.com/in/gabriel-silvasandes-9758a6386)
+LinkedIn: [gabriel-silvasandes](https://www.linkedin.com/in/gabriel-silva-sandes-9758a6386/)
 E-mail: gabrielsilvasandes0@gmail.com
