@@ -1,39 +1,51 @@
-# Olá! Eu sou o Gabriel Sandes 👋🏻
+# Gabriel Silva Sandes
 
-🎓 Estudante de Tecnologia da Informação.
+**Técnico em Informática em formação · Suporte Técnico e Infraestrutura de TI**
+Poá, SP · Disponível para início imediato (CLT, estágio ou PJ), presencial ou híbrido no Alto Tietê e Grande SP
 
-## 🔗 Contato
+[LinkedIn](https://www.linkedin.com/in/gabriel-silvasandes-9758a6386) · [gabrielsilvasandes0@gmail.com](mailto:gabrielsilvasandes0@gmail.com)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-silva-sandes-9758a6386/)
-
-## 🌐 Frontend
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![React.js](https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-
-## ⚙️ Backend
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-
-## 🗄️ Banco de Dados
-
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Apache Cassandra](https://img.shields.io/badge/Apache%20Cassandra-1287B1?style=for-the-badge&logo=apachecassandra&logoColor=white)
-
-## 🔧 Ferramentas
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-## 🖥️ Infraestrutura
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Networking](https://img.shields.io/badge/Networking-0078D4?style=for-the-badge&logo=cisco&logoColor=white)
 ---
 
-🎯 Foco em **Desenvolvimento Web Full Stack**
+## Sobre
+
+Estudo Técnico em Informática na ETEC de Itaquaquecetuba (conclusão em jun/2027) e, desde jun/2026, atendo clientes reais na Sandes Soluções Tecnológicas: diagnóstico, formatação, manutenção preventiva e corretiva, backup e montagem de computadores.
+
+Quero atuar em suporte técnico e infraestrutura. Uso programação para automatizar tarefas repetitivas de TI.
+
+## O que eu faço
+
+- Diagnóstico de falhas de hardware, Windows e rede
+- Instalação e configuração de Windows, drivers e softwares
+- Manutenção preventiva e corretiva (limpeza, pasta térmica, troca de componentes)
+- Backup e recuperação de arquivos antes de qualquer intervenção
+- Atendimento ao usuário: da triagem do problema à entrega, com orientação
+
+## Competências
+
+| Área | Uso prático | Em estudo |
+|---|---|---|
+| Sistemas operacionais | Windows (instalação, drivers, configuração) | Linux |
+| Redes | Diagnóstico de conectividade | — |
+| Hardware | Montagem, manutenção e substituição de componentes | — |
+| Automação | Python (projeto JARVIS) · Bash | Scripts para rotinas de suporte |
+| Banco de dados | MySQL | — |
+| Containers | — | Docker |
+| Ferramentas | Git, GitHub | — |
+
+## Projetos em destaque
+
+**[JARVIS](https://github.com/gabrielsilvasandes/ProjetoJarvis)** — Assistente virtual por voz em Python. Pesquisa em tempo real, respostas por voz e texto, clima, hora, memória de informações, alarme no Windows e abertura de vídeos. Usa duas APIs de IA. Projeto do curso técnico, apresentado na Expo Alto Tietê.
+`Python · Qt · APIs · Git`
+
+## Formação
+
+- Técnico em Informática, ETEC Itaquaquecetuba (2026–2027)
+- Ensino Médio (conclusão em mai/2027)
+- Formação em Engenharia de Dados, Alura **Nov/2025**
+- Inglês: básico (A2), em aprimoramento
+
+## Contato
+
+LinkedIn: [gabriel-silvasandes](https://www.linkedin.com/in/gabriel-silvasandes-9758a6386)
+E-mail: gabrielsilvasandes0@gmail.com
